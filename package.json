@@ -1,0 +1,16 @@
+{
+  "name": "xgxt-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "广州工商学院学生工作管理服务系统（学工系统）MCP 服务",
+  "bin": { "xgxt-mcp": "src/server.mjs" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "smoke": "node smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  }
+}
